@@ -227,6 +227,28 @@ h3 {
   font-weight: 600;
 }
 
+/* Bild-Logo (Schriftzug aus logo-wordmark.png) */
+.logo__img {
+  height: 46px;
+  width: auto;
+  display: block;
+}
+
+/* Footer-Logo: heller Badge, damit der dunkelblaue Schriftzug
+   auf dem dunklen Footer sichtbar bleibt */
+.footer-logo {
+  display: inline-block;
+  background: var(--cream);
+  padding: 10px 16px;
+  border-radius: 14px;
+  box-shadow: var(--shadow-sm);
+}
+.footer-logo img {
+  height: 42px;
+  width: auto;
+  display: block;
+}
+
 /* Nav-Links */
 .nav-links {
   display: flex;
@@ -1027,6 +1049,9 @@ h3 {
   }
   .container {
     padding-inline: 16px;
+  }
+  .logo__img {
+    height: 38px;
   }
   .footer-grid {
     grid-template-columns: 1fr;
