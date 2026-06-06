@@ -1,0 +1,25 @@
+LOGO-PLATZHALTER
+================
+
+Hier kommt später das echte Logo hinein.
+
+So tauschst du es aus:
+1. Lege deine Logodatei in diesen Ordner, z.B.:
+   logo/logo.svg   (am besten SVG oder transparentes PNG)
+
+2. Öffne index.html, impressum.html und datenschutz.html und ersetze
+   den Schriftzug-Platzhalter in der Navbar bzw. im Footer:
+
+   VORHER:
+     <span class="logo__mark">🍜</span>
+     <span class="logo__text">
+       <strong>Original Thai-Imbiss</strong>
+       <span>Böblingen</span>
+     </span>
+
+   NACHHER (Bild-Logo):
+     <img src="logo/logo.svg" alt="Original Thai-Imbiss" height="42" />
+
+Tipp: Das aktuelle Platzhalter-Design (rot-goldenes Quadrat mit 🍜 +
+Schriftzug) wirkt bereits sauber und kann bis zur Logo-Lieferung
+bedenkenlos in der Kundenvorschau gezeigt werden.

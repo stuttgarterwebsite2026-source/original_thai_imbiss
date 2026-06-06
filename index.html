@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Original Thai-Imbiss · Authentische Thai-Küche in Böblingen</title>
+    <meta
+      name="description"
+      content="Original Thai-Imbiss in Böblingen – authentische thailändische Küche & Streetfood. Currys, Pad Thai, frische Vorspeisen. 4,9 ★ bei 287 Google-Rezensionen."
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Original Thai-Imbiss · Böblingen" />
+    <meta
+      property="og:description"
+      content="Authentische thailändische Küche & Streetfood in Böblingen. 4,9 ★ bei 287 Google-Rezensionen."
+    />
+    <meta property="og:type" content="restaurant" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/styles.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍜</text></svg>"
+    />
+  </head>
+  <body>
+    <!-- ============ NAVBAR ============ -->
+    <header class="navbar" id="navbar">
+      <div class="container navbar__inner">
+        <!-- LOGO-PLATZHALTER: später echte Logodatei einsetzen
+             (z.B. <img src="logo/logo.svg" alt="Original Thai-Imbiss" />) -->
+        <a href="#home" class="logo" aria-label="Original Thai-Imbiss – Startseite">
+          <span class="logo__mark">🍜</span>
+          <span class="logo__text">
+            <strong>Original Thai-Imbiss</strong>
+            <span>Böblingen</span>
+          </span>
+        </a>
+
+        <nav class="nav-links" id="nav-links" aria-label="Hauptnavigation">
+          <a href="#home" data-i18n="nav.home">Start</a>
+          <a href="#menu" data-i18n="nav.menu">Menü</a>
+          <a href="#hours" data-i18n="nav.hours">Öffnungszeiten</a>
+          <a href="#contact" data-i18n="nav.contact">Kontakt</a>
+          <a href="tel:+491722325564" class="nav-cta" data-i18n="nav.call">Anrufen</a>
+
+          <div class="lang-toggle" role="group" aria-label="Sprache / Language">
+            <button type="button" data-lang-btn="de" aria-pressed="true">DE</button>
+            <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+          </div>
+        </nav>
+
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-label="Menü öffnen"
+          aria-controls="nav-links"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- ============ HERO ============ -->
+      <section class="hero" id="home">
+        <div class="container hero__inner">
+          <span class="hero__badge" data-i18n="hero.badge"
+            >★ 4,9 · 287 Google-Rezensionen</span
+          >
+          <h1 class="hero__title" data-i18n="hero.title">
+            Authentische Thai-Küche aus Böblingen
+          </h1>
+          <p class="hero__subtitle" data-i18n="hero.subtitle">
+            Frisch im Wok zubereitet – aromatische Currys, knuspriges Pad Thai
+            und echtes thailändisches Streetfood zum Mitnehmen.
+          </p>
+
+          <div class="status" data-status aria-live="polite"></div>
+
+          <div class="hero__actions">
+            <a href="tel:+491722325564" class="btn btn--primary">
+              📞 <span data-i18n="hero.cta.call">Anrufen / Bestellen</span>
+            </a>
+            <a
+              href="https://www.google.com/maps/dir/?api=1&destination=Heinkelstra%C3%9Fe+9%2C+71034+B%C3%B6blingen"
+              target="_blank"
+              rel="noopener"
+              class="btn btn--ghost"
+            >
+              📍 <span data-i18n="hero.cta.route">Route planen</span>
+            </a>
+          </div>
+
+          <p class="hero__location">
+            📌 <span data-i18n="hero.location"
+              >Heinkelstraße 9, 71034 Böblingen · in der Game Zone Casino</span
+            >
+          </p>
+        </div>
+      </section>
+
+      <!-- ============ MENÜ ============ -->
+      <section class="section" id="menu">
+        <div class="container">
+          <div class="section__head" data-reveal>
+            <span class="kicker" data-i18n="menu.kicker">Unsere Karte</span>
+            <h2 class="section__title" data-i18n="menu.title">
+              Beispiel-Menükarte
+            </h2>
+            <span class="menu-disclaimer">
+              ⓘ <span data-i18n="menu.disclaimer"
+                >Auszug aus unserer Speisekarte · Änderungen vorbehalten.</span
+              >
+            </span>
+            <p class="menu-allergen-note" data-i18n="menu.allergenNote">
+              Buchstaben &amp; Zahlen (z. B. a1, b, c …) kennzeichnen Allergene
+              und Zusatzstoffe – Legende auf Anfrage.
+            </p>
+          </div>
+
+          <!-- Menü wird aus js/menu-data.js gerendert -->
+          <div class="menu-grid" id="menu-grid"></div>
+        </div>
+      </section>
+
+      <!-- ============ ÖFFNUNGSZEITEN ============ -->
+      <section class="section section--alt" id="hours">
+        <div class="container">
+          <div class="section__head" data-reveal>
+            <span class="kicker" data-i18n="hours.kicker"
+              >Wann wir für dich da sind</span
+            >
+            <h2 class="section__title" data-i18n="hours.title">
+              Öffnungszeiten
+            </h2>
+          </div>
+
+          <div class="hours-wrap" data-reveal>
+            <div class="hours-status">
+              <div class="status" data-status aria-live="polite"></div>
+            </div>
+            <table class="hours-table">
+              <tbody id="hours-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ KONTAKT ============ -->
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="section__head" data-reveal>
+            <span class="kicker" data-i18n="contact.kicker">Besuch uns</span>
+            <h2 class="section__title" data-i18n="contact.title">
+              Standort & Kontakt
+            </h2>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-info" data-reveal>
+              <div class="info-card">
+                <div class="info-card__icon">📍</div>
+                <div>
+                  <div class="info-card__label" data-i18n="contact.addressLabel">
+                    Adresse
+                  </div>
+                  <div class="info-card__value">
+                    Heinkelstraße 9<br />71034 Böblingen
+                    <small data-i18n="contact.addressNote"
+                      >In der „Game Zone Casino“</small
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <div class="info-card">
+                <div class="info-card__icon">📞</div>
+                <div>
+                  <div class="info-card__label" data-i18n="contact.phoneLabel">
+                    Telefon
+                  </div>
+                  <div class="info-card__value">
+                    <a href="tel:+491722325564">0172 2325564</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="info-card">
+                <div class="info-card__icon">🕒</div>
+                <div>
+                  <div class="info-card__label" data-i18n="contact.hoursLabel">
+                    Öffnungszeiten
+                  </div>
+                  <div class="info-card__value">
+                    <div class="status" data-status aria-live="polite"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-actions">
+                <a
+                  href="https://www.google.com/maps/dir/?api=1&destination=Heinkelstra%C3%9Fe+9%2C+71034+B%C3%B6blingen"
+                  target="_blank"
+                  rel="noopener"
+                  class="btn btn--outline"
+                >
+                  🗺️ <span data-i18n="contact.cta.route">In Google Maps öffnen</span>
+                </a>
+                <a
+                  href="https://wa.me/491722325564"
+                  target="_blank"
+                  rel="noopener"
+                  class="btn btn--wa"
+                >
+                  💬 <span data-i18n="contact.cta.whatsapp">WhatsApp</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Karte: lädt erst nach Cookie-Zustimmung (DSGVO) -->
+            <div class="map-wrap" data-reveal>
+              <iframe
+                id="map-frame"
+                data-src="https://maps.google.com/maps?q=Heinkelstra%C3%9Fe%209%2C%2071034%20B%C3%B6blingen&z=16&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Karte"
+                data-i18n-attr="title:contact.mapTitle"
+              ></iframe>
+              <div class="map-placeholder" id="map-placeholder">
+                <div class="map-placeholder__inner">
+                  <div style="font-size: 2rem">🗺️</div>
+                  <p>
+                    Google Maps wird erst nach deiner Zustimmung geladen.<br />
+                    <em>Google Maps loads only after your consent.</em>
+                  </p>
+                  <button class="btn btn--outline" id="map-load-btn" type="button">
+                    Karte laden / Load map
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <!-- LOGO-PLATZHALTER (Footer) -->
+            <span class="logo">
+              <span class="logo__mark">🍜</span>
+              <span class="logo__text">
+                <strong>Original Thai-Imbiss</strong>
+                <span>Böblingen</span>
+              </span>
+            </span>
+            <p class="footer-tagline" data-i18n="footer.tagline">
+              Authentische thailändische Küche & Streetfood in Böblingen.
+            </p>
+          </div>
+
+          <div>
+            <h4 data-i18n="footer.contact">Kontakt</h4>
+            <ul>
+              <li>Heinkelstraße 9</li>
+              <li>71034 Böblingen</li>
+              <li><a href="tel:+491722325564">0172 2325564</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 data-i18n="footer.hours">Öffnungszeiten</h4>
+            <ul>
+              <li class="footer-hours-line">
+                <span data-i18n="day.tue">Dienstag</span><span>11:30–20:30</span>
+              </li>
+              <li class="footer-hours-line">
+                <span data-i18n="day.wed">Mittwoch</span><span>11:30–20:30</span>
+              </li>
+              <li class="footer-hours-line">
+                <span data-i18n="day.thu">Donnerstag</span><span>11:30–20:30</span>
+              </li>
+              <li class="footer-hours-line">
+                <span data-i18n="day.fri">Freitag</span><span>11:30–20:30</span>
+              </li>
+              <li class="footer-hours-line">
+                <span data-i18n="day.sat">Samstag</span><span>13:30–20:30</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>
+            © <span id="footer-year">2026</span> Original Thai-Imbiss ·
+            <span data-i18n="footer.rights">Alle Rechte vorbehalten.</span>
+          </span>
+          <nav aria-label="Rechtliches">
+            <a href="impressum.html" data-i18n="footer.imprint">Impressum</a>
+            <a href="datenschutz.html" data-i18n="footer.privacy">Datenschutz</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ============ COOKIE-BANNER ============ -->
+    <div
+      class="cookie-banner"
+      id="cookie-banner"
+      role="dialog"
+      aria-live="polite"
+      aria-label="Cookie-Hinweis"
+      hidden
+    >
+      <p class="cookie-banner__text">
+        <span data-i18n="cookie.text"
+          >Wir verwenden nur technisch notwendige Cookies sowie – nach deiner
+          Zustimmung – die eingebettete Google-Karte. Mehr dazu in der
+          Datenschutzerklärung.</span
+        >
+        <a href="datenschutz.html" data-i18n="footer.privacy">Datenschutz</a>
+      </p>
+      <div class="cookie-banner__actions">
+        <button class="btn btn--outline" id="cookie-decline" type="button">
+          <span data-i18n="cookie.decline">Ablehnen</span>
+        </button>
+        <button class="btn btn--primary" id="cookie-accept" type="button">
+          <span data-i18n="cookie.accept">Akzeptieren</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/translations.js"></script>
+    <script src="js/menu-data.js"></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
